@@ -39,16 +39,16 @@
 ***Окно производительности***
 
  🙋Нажав на кнопку "ЦП" - высветятся все данные про центральный процессор.
-![image](https://github.com/user-attachments/assets/a8328878-d60d-499e-ae1e-4f050ccd8293)
+![Снимок экрана 2025-04-30 000637](https://github.com/user-attachments/assets/5d363f54-6633-473c-8feb-5b68262ec8e0)
 
  🙋Нажав на кнопку "Память" - высветятся все данные про используемую память в пк.
-![image](https://github.com/user-attachments/assets/728b32f5-026e-40a6-90c4-01e46239fa88)
+![Снимок экрана 2025-04-30 000650](https://github.com/user-attachments/assets/240184c6-7c4d-4aa3-b800-f7ea404e0048)
  
  🙋Нажав на кнопку "Диск" - высветятся все данные про диск вашего пк.
-![image](https://github.com/user-attachments/assets/afe92736-2d46-4b18-b14a-4c3bb92b8bbc)
+![Снимок экрана 2025-04-30 000702](https://github.com/user-attachments/assets/f2f18575-15fd-48be-a247-ba7c0132d3de)
 
  🙋Нажав на кнопку "Ethernet" - высветятся все данные про использование ethernet в вашем компьютере.
-![image](https://github.com/user-attachments/assets/abd64455-f81d-48aa-99a2-313ddd21d6ba)
+![Снимок экрана 2025-04-30 000723](https://github.com/user-attachments/assets/57e7254c-622f-4cf8-99d2-2e2d09f51488)
 
 ***Окно слубж***
 
